@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SHOPNEST | Shop Smarter</title>
+
+    <meta name="description" content="Discover electronics, gadgets and everyday essentials at SHOPNEST.">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white fixed-top shop-navbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                <i class="bi bi-bag-check-fill"></i>
+                SHOPNEST<span>.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#shopNavbar"
+                aria-controls="shopNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="shopNavbar">
+
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#deals">Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <a href="#products" class="nav-icon" aria-label="Search products">
+                        <i class="bi bi-search"></i>
+                    </a>
+                    <a href="#products" class="nav-icon" aria-label="Shopping cart">
+                        <i class="bi bi-cart3"></i>
+                    </a>
+                    <a href="#deals" class="btn shop-nav-btn">Shop Now</a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-12 col-lg-6">
+                    <div class="hero-content">
+
+                        <span class="hero-label">
+                            YOUR EVERYDAY SHOPPING DESTINATION
+                        </span>
+
+                        <h1>
+                            Discover more.<br>
+                            Shop <span>better.</span>
+                        </h1>
+
+                        <p>
+                            Find the products you love, explore exciting deals
+                            and make every shopping experience worthwhile.
+                        </p>
+
+                        <div class="hero-buttons">
+                            <a href="#products" class="btn primary-btn">
+                                Explore Products
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                            <a href="#categories" class="secondary-btn">
+                                Browse Categories
+                            </a>
+                        </div>
+
+                        <div class="hero-benefits">
+                            <span><i class="bi bi-check-circle-fill"></i> Quality Products</span>
+                            <span><i class="bi bi-check-circle-fill"></i> Great Deals</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-6">
+                    <div class="hero-image-container">
+                        <img src="images/hero.jpg"
+                            class="img-fluid hero-image"
+                            alt="SHOPNEST shopping collection">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CATEGORIES SECTION -->
+    <section class="categories-section section-padding" id="categories">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">EXPLORE OUR COLLECTION</span>
+                <h2>Shop by <span>Categories</span></h2>
+                <p>Explore products across your favourite categories.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="category-card shadow-sm">
+                        <img src="images/watch.jpg" class="img-fluid category-image"
+                            alt="Smart watch">
+                        <h5>Smart Watches</h5>
+                        <p>Stay connected</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="category-card shadow-sm">
+                        <img src="images/camera.jpg" class="img-fluid category-image"
+                            alt="Digital camera">
+                        <h5>Cameras</h5>
+                        <p>Capture moments</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="category-card shadow-sm">
+                        <img src="images/fitness.jpg" class="img-fluid category-image"
+                            alt="Fitness equipment">
+                        <h5>Fitness</h5>
+                        <p>Stay active</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="category-card shadow-sm">
+                        <img src="images/headphones.jpg" class="img-fluid category-image"
+                            alt="Wireless headphones">
+                        <h5>Headphones</h5>
+                        <p>Enjoy every sound</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- DEALS SECTION -->
+    <section class="deals-section section-padding" id="deals">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">DON'T MISS OUT</span>
+                <h2>Explore Deals & <span>Offers</span></h2>
+                <p>Find something special at an attractive price.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6">
+                    <div class="deal-card shadow">
+                        <span class="deal-tag">LIMITED OFFERS</span>
+                        <h3>Up to 80% off</h3>
+                        <p>Electronics & Gadgets</p>
+
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <img src="images/watch.jpg" class="img-fluid deal-image"
+                                    alt="Smart watch offer">
+                                <h6>Smart Watches</h6>
+                            </div>
+                            <div class="col-6">
+                                <img src="images/camera.jpg" class="img-fluid deal-image"
+                                    alt="Camera offer">
+                                <h6>Cameras</h6>
+                            </div>
+                        </div>
+
+                        <a href="#products" class="deal-link">
+                            See All Deals <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="deal-card deal-card-dark shadow">
+                        <span class="deal-tag">FRESH COLLECTION</span>
+                        <h3>Upgrade your lifestyle</h3>
+                        <p>Discover products made for everyday living.</p>
+
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <img src="images/fitness.jpg" class="img-fluid deal-image"
+                                    alt="Fitness products">
+                                <h6>Fitness Gear</h6>
+                            </div>
+                            <div class="col-6">
+                                <img src="images/headphones.jpg" class="img-fluid deal-image"
+                                    alt="Headphones">
+                                <h6>Audio Gadgets</h6>
+                            </div>
+                        </div>
+
+                        <a href="#products" class="deal-link">
+                            Explore Collection <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="products-section section-padding" id="products">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">HANDPICKED FOR YOU</span>
+                <h2>Featured <span>Products</span></h2>
+                <p>Discover some of our popular product picks.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/watch.jpg" class="img-fluid product-image"
+                                alt="Smart watch">
+                            <span class="product-badge">Popular</span>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Wearables</span>
+                            <h5>Smart Watch Pro</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i> 4.8
+                            </div>
+                            <div class="product-price">₹2,499 <del>₹3,999</del></div>
+                            <a href="#get-in-touch" class="product-btn">View Product</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/camera.jpg" class="img-fluid product-image"
+                                alt="Digital camera">
+                            <span class="product-badge">Trending</span>
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Photography</span>
+                            <h5>Digital Camera</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i> 4.6
+                            </div>
+                            <div class="product-price">₹8,499 <del>₹10,999</del></div>
+                            <a href="#get-in-touch" class="product-btn">View Product</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/fitness.jpg" class="img-fluid product-image"
+                                alt="Fitness equipment">
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Fitness</span>
+                            <h5>Fitness Kit</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i> 4.5
+                            </div>
+                            <div class="product-price">₹1,299 <del>₹1,899</del></div>
+                            <a href="#get-in-touch" class="product-btn">View Product</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/headphones.jpg" class="img-fluid product-image"
+                                alt="Wireless headphones">
+                        </div>
+                        <div class="product-details">
+                            <span class="product-category">Audio</span>
+                            <h5>Wireless Headphones</h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i> 4.7
+                            </div>
+                            <div class="product-price">₹1,799 <del>₹2,499</del></div>
+                            <a href="#get-in-touch" class="product-btn">View Product</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="about-section section-padding" id="about">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <span class="section-label">THE SHOPNEST DIFFERENCE</span>
+                <h2>Shopping made <span>simple.</span></h2>
+                <p>A convenient way to discover the products you need.</p>
+            </div>
+
+            <div class="row g-4 mt-3">
+
+                <div class="col-12 col-md-4">
+                    <div class="about-card">
+                        <i class="bi bi-box-seam"></i>
+                        <h5>Curated Products</h5>
+                        <p>Explore a selection of products across everyday categories.</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="about-card">
+                        <i class="bi bi-tag"></i>
+                        <h5>Exciting Offers</h5>
+                        <p>Discover attractive sample deals and featured collections.</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="about-card">
+                        <i class="bi bi-phone"></i>
+                        <h5>Easy Browsing</h5>
+                        <p>Explore the website comfortably across different screen sizes.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="get-in-touch">
+        <div class="container text-center">
+            <span class="section-label">LET'S CONNECT</span>
+            <h2>Have a question?</h2>
+            <p>We would love to hear from you.</p>
+
+            <a href="mailto:shaikbasha.projects@gmail.com?subject=SHOPNEST%20Enquiry"
+                class="btn contact-btn">
+                Contact Us <i class="bi bi-arrow-up-right"></i>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <a class="footer-brand" href="#home">
+                        <i class="bi bi-bag-check-fill"></i>
+                        SHOPNEST<span>.</span>
+                    </a>
+                    <p>
+                        Discover products you love and enjoy a simpler
+                        shopping experience with SHOPNEST.
+                    </p>
+                </div>
+
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h6>Explore</h6>
+                    <a href="#home">Home</a>
+                    <a href="#categories">Categories</a>
+                    <a href="#deals">Deals</a>
+                    <a href="#products">Products</a>
+                </div>
+
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h6>Categories</h6>
+                    <a href="#categories">Wearables</a>
+                    <a href="#categories">Cameras</a>
+                    <a href="#categories">Fitness</a>
+                    <a href="#categories">Audio</a>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <h6>Contact</h6>
+                    <a href="mailto:shaikbasha.projects@gmail.com">
+                        shaikbasha.projects@gmail.com
+                    </a>
+                    <p>Thank you for visiting SHOPNEST.</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 SHOPNEST. All rights reserved.</p>
+                <p>Shop smarter. Live better.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

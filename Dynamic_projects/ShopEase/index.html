@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Smart Shopping</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Announcement -->
+  <div class="announcement text-center">
+    Free delivery on orders above ₹999
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Shop<span>Ease.</span></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="wishlistNav" aria-label="Wishlist">
+            <i class="fa-regular fa-heart"></i>
+            <span id="wishlistCount">0</span>
+          </button>
+          <button class="icon-btn" id="cartNav" aria-label="Shopping cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <section id="home" class="container mt-4">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="hero-slide hero-one">
+            <div class="hero-content">
+              <p class="hero-tag">NEW COLLECTION</p>
+              <h1>Find Your<br>Everyday Style.</h1>
+              <p>Discover products that match your lifestyle.</p>
+              <a href="#products" class="btn shop-btn">Shop Now</a>
+            </div>
+            <div class="hero-image">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900" alt="Red sneaker">
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="hero-slide hero-two">
+            <div class="hero-content">
+              <p class="hero-tag">SMART CHOICES</p>
+              <h1>Upgrade Your<br>Tech Life.</h1>
+              <p>Explore accessories for your daily needs.</p>
+              <a href="#products" class="btn shop-btn">Explore Products</a>
+            </div>
+            <div class="hero-image">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900" alt="Headphones">
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="container benefits-section">
+    <div class="row g-3">
+      <div class="col-6 col-lg-3">
+        <div class="benefit"><i class="fa-solid fa-truck-fast"></i><div><strong>Free Delivery</strong><small>On selected orders</small></div></div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="benefit"><i class="fa-solid fa-shield-halved"></i><div><strong>Secure Shopping</strong><small>Safe experience</small></div></div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="benefit"><i class="fa-solid fa-rotate-left"></i><div><strong>Easy Returns</strong><small>Simple return policy</small></div></div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="benefit"><i class="fa-solid fa-headset"></i><div><strong>Support</strong><small>We're here to help</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="container section-space">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">OUR COLLECTION</p>
+        <h2>Explore Products</h2>
+        <p class="muted">Find something you'll love.</p>
+      </div>
+      <span id="resultCount" class="muted"></span>
+    </div>
+
+    <!-- Search and filters -->
+    <div class="filter-panel">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products">
+      </div>
+
+      <select id="categoryFilter" class="form-select" aria-label="Filter by category">
+        <option value="all">All Categories</option>
+        <option value="Fashion">Fashion</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Lifestyle">Lifestyle</option>
+      </select>
+
+      <select id="sortFilter" class="form-select" aria-label="Sort products">
+        <option value="default">Sort By</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="name">Name: A to Z</option>
+      </select>
+    </div>
+
+    <div class="category-pills" id="categoryPills">
+      <button class="category-pill active" data-category="all">All</button>
+      <button class="category-pill" data-category="Fashion">Fashion</button>
+      <button class="category-pill" data-category="Electronics">Electronics</button>
+      <button class="category-pill" data-category="Accessories">Accessories</button>
+      <button class="category-pill" data-category="Lifestyle">Lifestyle</button>
+    </div>
+
+    <div class="row g-4" id="productGrid"></div>
+    <div id="emptyProducts" class="empty-state d-none">
+      <i class="fa-solid fa-box-open"></i>
+      <h4>No products found</h4>
+      <p>Try another search or category.</p>
+      <button class="btn shop-btn" id="resetFilters">Clear Filters</button>
+    </div>
+  </section>
+
+  <!-- Promo -->
+  <section class="container section-space">
+    <div class="promo-banner">
+      <div>
+        <p class="eyebrow">SPECIAL OFFER</p>
+        <h2>A little something<br>for your next order.</h2>
+        <p>Explore our collection and find your favourites.</p>
+        <a href="#products" class="btn promo-btn">Discover Now</a>
+      </div>
+      <i class="fa-solid fa-gift"></i>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container section-space">
+    <div class="about-card">
+      <p class="eyebrow">ABOUT SHOPEASE</p>
+      <h2>Shopping made simple.</h2>
+      <p>ShopEase is a frontend shopping experience built to make product discovery simple and enjoyable. Browse collections, save favourites and manage your shopping cart in one place.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container section-space">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Contact Us</h2>
+        <p class="muted">Have a question? Send us a message.</p>
+      </div>
+    </div>
+
+    <form id="contactForm" class="contact-form">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label for="contactName" class="form-label">Your Name</label>
+          <input id="contactName" class="form-control" type="text" required minlength="2" placeholder="Enter your name">
+        </div>
+        <div class="col-md-6">
+          <label for="contactEmail" class="form-label">Email Address</label>
+          <input id="contactEmail" class="form-control" type="email" required placeholder="you@example.com">
+        </div>
+        <div class="col-12">
+          <label for="contactMessage" class="form-label">Message</label>
+          <textarea id="contactMessage" class="form-control" rows="4" required minlength="10" placeholder="Write your message..."></textarea>
+        </div>
+        <div class="col-12">
+          <button class="btn shop-btn" type="submit">Send Message</button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <a class="navbar-brand text-white fw-bold" href="#home">Shop<span>Ease.</span></a>
+          <p class="footer-description">A simple and convenient shopping experience.</p>
+        </div>
+        <div class="col-md-3">
+          <h6>Quick Links</h6>
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+        </div>
+        <div class="col-md-3">
+          <h6>Follow Us</h6>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p class="copyright">© 2026 ShopEase. Built for learning purposes.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Offcanvas -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartPanel">
+    <div class="offcanvas-header">
+      <h5 class="fw-bold">Your Shopping Cart</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div id="cartItems"></div>
+      <div class="cart-summary">
+        <div class="d-flex justify-content-between mb-2">
+          <span>Subtotal</span><strong id="cartSubtotal">₹0</strong>
+        </div>
+        <div class="d-flex justify-content-between mb-3">
+          <span>Delivery</span><strong id="deliveryCost">₹0</strong>
+        </div>
+        <div class="d-flex justify-content-between total-line">
+          <strong>Total</strong><strong id="cartTotal">₹0</strong>
+        </div>
+        <button class="btn shop-btn w-100 mt-3" id="checkoutBtn">Proceed to Checkout</button>
+        <p class="small text-muted mt-2">Demo checkout only. No real payment is processed.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div class="modal fade" id="productModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content" id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal fade" id="checkoutModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Checkout Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="checkoutForm">
+            <label class="form-label" for="buyerName">Full Name</label>
+            <input class="form-control mb-3" id="buyerName" required minlength="2">
+
+            <label class="form-label" for="buyerEmail">Email</label>
+            <input class="form-control mb-3" id="buyerEmail" type="email" required>
+
+            <label class="form-label" for="buyerAddress">Delivery Address</label>
+            <textarea class="form-control mb-3" id="buyerAddress" rows="3" required minlength="10"></textarea>
+
+            <button class="btn shop-btn w-100" type="submit">Place Demo Order</button>
+          </form>
+          <p class="small text-muted mt-3 mb-0">This demo does not collect or transmit your details. Order data is not sent to a server.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="appToast" class="toast" role="status" aria-live="polite">
+      <div class="toast-body" id="toastMessage">Done!</div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

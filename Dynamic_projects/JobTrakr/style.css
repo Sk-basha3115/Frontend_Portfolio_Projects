@@ -1,0 +1,796 @@
+:root {
+    --ink: #182230;
+    --muted: #7b8796;
+    --line: #e9edf2;
+    --blue: #3157a4;
+    --bg: #f7f8fb
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 14px 'DM Sans', sans-serif
+}
+
+.layout {
+    min-height: 100vh
+}
+
+.sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 235px;
+    background: #fff;
+    border-right: 1px solid var(--line);
+    padding: 28px 16px;
+    display: flex;
+    flex-direction: column;
+    z-index: 5
+}
+
+.brand {
+    font: 800 22px Manrope;
+    color: var(--blue);
+    text-decoration: none;
+    margin: 0 8px 42px
+}
+
+.sidebar small {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #9aa3af;
+    font-weight: 700;
+    margin: 18px 10px 8px
+}
+
+.nav {
+    border: 0;
+    background: transparent;
+    text-align: left;
+    color: #687587;
+    padding: 11px 12px;
+    border-radius: 8px;
+    margin: 2px 0
+}
+
+.nav:hover,
+.nav.active {
+    background: #edf3ff;
+    color: var(--blue);
+    font-weight: 700
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid var(--line);
+    padding: 18px 8px 0;
+    font-size: 12px
+}
+
+.sidebar-bottom p {
+    color: var(--muted);
+    font-size: 10px;
+    margin: 4px 0
+}
+
+.layout main {
+    margin-left: 235px
+}
+
+.topbar {
+    height: 70px;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    color: #9aa3af;
+    font-size: 12px
+}
+
+.topbar b {
+    color: var(--ink)
+}
+
+.menu {
+    display: none
+}
+
+.content {
+    max-width: 1500px;
+    margin: auto;
+    padding: 32px
+}
+
+.page {
+    display: none
+}
+
+.page.active {
+    display: block
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 15px;
+    margin-bottom: 24px
+}
+
+.heading small {
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    color: #9aa3af;
+    font-weight: 700
+}
+
+.heading h1 {
+    font: 800 27px Manrope;
+    margin: 6px 0
+}
+
+.heading p,
+.panel>p {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 0
+}
+
+.heading #today {
+    font-size: 11px;
+    color: var(--muted);
+    background: white;
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 7px
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 18px
+}
+
+.stats article,
+.panel,
+.docs article {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    padding: 19px
+}
+
+.stats label {
+    display: block;
+    font-size: 12px;
+    color: #687587
+}
+
+.stats strong {
+    display: block;
+    font: 800 29px Manrope;
+    margin: 10px 0 2px
+}
+
+.stats small {
+    font-size: 10px;
+    color: #9aa3af
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px
+}
+
+.panel {
+    margin-bottom: 16px
+}
+
+.panel h3 {
+    font: 700 15px Manrope;
+    margin: 0 0 5px
+}
+
+.panel>p {
+    margin-bottom: 16px
+}
+
+.pipeline-row {
+    display: grid;
+    grid-template-columns: 85px 1fr 22px;
+    gap: 10px;
+    align-items: center;
+    font-size: 11px;
+    margin: 14px 0;
+    color: #687587
+}
+
+.track {
+    height: 7px;
+    background: #f0f2f6;
+    border-radius: 9px;
+    overflow: hidden
+}
+
+.track span {
+    display: block;
+    height: 100%;
+    border-radius: 9px
+}
+
+.up-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 12px 0;
+    font-size: 11px
+}
+
+.date-tile {
+    background: #edf3ff;
+    color: var(--blue);
+    border-radius: 8px;
+    padding: 8px;
+    text-align: center;
+    min-width: 42px
+}
+
+.up-item small {
+    display: block;
+    color: var(--muted);
+    margin-top: 3px
+}
+
+.table {
+    font-size: 11px;
+    margin: 15px 0 0;
+    vertical-align: middle
+}
+
+.table th {
+    font-size: 9px;
+    color: #9aa3af
+}
+
+.table td {
+    color: #687587
+}
+
+.table td strong {
+    display: block;
+    color: var(--ink)
+}
+
+.pill {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 4px 8px;
+    font-size: 9px;
+    font-weight: 700;
+    background: #edf3ff;
+    color: #4169b5
+}
+
+.pill.Interview {
+    background: #f1edfc;
+    color: #7454b8
+}
+
+.pill.Offer {
+    background: #e8f7ef;
+    color: #16845b
+}
+
+.pill.Rejected {
+    background: #fff0f0;
+    color: #c94c55
+}
+
+.pill.Saved {
+    background: #fff6e7;
+    color: #a87318
+}
+
+.tabs {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin-bottom: 14px
+}
+
+.tab {
+    border: 0;
+    background: transparent;
+    padding: 8px 12px;
+    border-radius: 7px;
+    color: #7b8796;
+    font-size: 11px
+}
+
+.tab.active {
+    background: #edf1f7;
+    color: var(--ink);
+    font-weight: 700
+}
+
+.filters {
+    display: flex;
+    gap: 10px
+}
+
+.filters input {
+    flex: 1
+}
+
+.filters select {
+    max-width: 170px
+}
+
+.resulthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0 12px
+}
+
+.resulthead h3 {
+    font: 700 15px Manrope
+}
+
+.resulthead span {
+    font: 500 11px 'DM Sans';
+    color: var(--muted)
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px
+}
+
+.job-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    padding: 16px;
+    min-width: 0
+}
+
+.cardtop {
+    display: flex;
+    justify-content: space-between;
+    color: #9aa3af;
+    font-size: 10px;
+    margin-bottom: 13px
+}
+
+.logo {
+    width: 35px;
+    height: 35px;
+    background: #edf3ff;
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    font-weight: 800;
+    margin-bottom: 10px
+}
+
+.job-card h4 {
+    font: 700 13px Manrope;
+    margin: 0 0 4px
+}
+
+.job-card p {
+    font-size: 10px;
+    color: var(--muted);
+    margin: 0 0 12px
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 14px
+}
+
+.tag {
+    font-size: 9px;
+    background: #f1f3f6;
+    color: #687587;
+    border-radius: 20px;
+    padding: 4px 7px
+}
+
+.cardbottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #687587;
+    gap: 5px
+}
+
+.detailbtn {
+    border: 0;
+    background: #182230;
+    color: white;
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 10px
+}
+
+.empty {
+    grid-column: 1/-1;
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border: 1px dashed #dce2ea;
+    border-radius: 10px;
+    color: var(--muted)
+}
+
+.kanban {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(180px, 1fr));
+    gap: 12px;
+    overflow: auto
+}
+
+.column {
+    background: #eef1f5;
+    border-radius: 9px;
+    padding: 12px;
+    min-height: 280px
+}
+
+.column h4 {
+    font-size: 11px;
+    font-weight: 700
+}
+
+.kcard {
+    background: #fff;
+    border: 1px solid var(--line);
+    padding: 11px;
+    border-radius: 8px;
+    margin: 9px 0
+}
+
+.kcard b {
+    display: block;
+    font-size: 11px
+}
+
+.kcard small {
+    font-size: 10px;
+    color: var(--muted)
+}
+
+.kcard select {
+    font-size: 10px;
+    margin-top: 8px
+}
+
+.docs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px
+}
+
+.docs article b {
+    font-size: 12px
+}
+
+.docs p,
+.muted {
+    font-size: 10px;
+    color: var(--muted);
+    margin: 8px 0
+}
+
+.settings {
+    max-width: 850px
+}
+
+.settings>div {
+    padding: 17px 0;
+    border-bottom: 1px solid var(--line)
+}
+
+.settings>div:last-child {
+    border: 0
+}
+
+.settings b {
+    font-size: 12px
+}
+
+.settings p {
+    font-size: 10px;
+    color: var(--muted);
+    margin: 4px 0 10px
+}
+
+.settings input.form-control {
+    max-width: 260px;
+    margin-top: 8px
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px
+}
+
+.calday {
+    min-height: 65px;
+    border: 1px solid #eff1f4;
+    border-radius: 6px;
+    padding: 7px;
+    font-size: 10px
+}
+
+.calday.muted {
+    background: #fafbfc;
+    color: #c0c6cf
+}
+
+.calday.today {
+    border-color: #8da7dc;
+    background: #f4f7ff
+}
+
+.calname {
+    text-align: center;
+    color: #9aa3af;
+    font-size: 10px;
+    padding: 8px
+}
+
+.calday.event:after {
+    content: '';
+    display: block;
+    background: var(--blue);
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    margin-top: 5px
+}
+
+.eventrow {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f2f5;
+    font-size: 11px
+}
+
+.eventrow small {
+    display: block;
+    color: var(--muted);
+    margin-top: 3px
+}
+
+.modal-content {
+    border: 0;
+    border-radius: 12px
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--line);
+    padding: 18px 22px
+}
+
+.modal-header h2 {
+    font: 800 18px Manrope
+}
+
+.modal-header p {
+    font-size: 11px;
+    color: var(--muted);
+    margin: 3px 0 0
+}
+
+.modal-body {
+    padding: 20px 22px
+}
+
+.modal-body label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 5px
+}
+
+.form-control,
+.form-select {
+    font-size: 12px
+}
+
+.detailgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px
+}
+
+.detailgrid small {
+    display: block;
+    color: #9aa3af;
+    font-size: 9px;
+    text-transform: uppercase
+}
+
+.detailgrid b {
+    font-size: 11px;
+    overflow-wrap: anywhere
+}
+
+.detailgrid .notes {
+    grid-column: 1/-1;
+    background: #f7f8fb;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 11px
+}
+
+.btn-primary {
+    background: var(--blue);
+    border-color: var(--blue)
+}
+
+@media(max-width:1050px) {
+    .sidebar {
+        width: 205px
+    }
+
+    .layout main {
+        margin-left: 205px
+    }
+
+    .content {
+        padding: 25px
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .kanban {
+        grid-template-columns: repeat(5, 185px)
+    }
+}
+
+@media(max-width:720px) {
+    .sidebar {
+        transform: translateX(-105%);
+        transition: .2s;
+        box-shadow: 8px 0 30px #0001
+    }
+
+    .sidebar.open {
+        transform: translateX(0)
+    }
+
+    .layout main {
+        margin-left: 0
+    }
+
+    .menu {
+        display: block;
+        border: 0;
+        background: none;
+        margin-right: 10px
+    }
+
+    .topbar {
+        height: 62px;
+        padding: 0 15px;
+        justify-content: flex-start
+    }
+
+    .topbar>div {
+        margin-left: auto
+    }
+
+    .content {
+        padding: 23px 15px
+    }
+
+    .heading h1 {
+        font-size: 23px
+    }
+
+    .two {
+        grid-template-columns: 1fr
+    }
+
+    .docs {
+        grid-template-columns: 1fr
+    }
+
+    .stats {
+        gap: 9px
+    }
+
+    .stats article {
+        padding: 14px
+    }
+
+    .stats strong {
+        font-size: 24px
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .filters {
+        flex-wrap: wrap
+    }
+
+    .filters input {
+        flex-basis: 100%
+    }
+
+    .filters select {
+        max-width: none;
+        flex: 1
+    }
+
+    .calday {
+        min-height: 50px;
+        padding: 5px
+    }
+
+    .calname {
+        font-size: 8px
+    }
+
+    .panel {
+        padding: 15px
+    }
+}
+
+@media(max-width:430px) {
+    .cards {
+        grid-template-columns: 1fr
+    }
+
+    .stats label {
+        font-size: 10px
+    }
+
+    .heading {
+        align-items: flex-start
+    }
+
+    .heading h1 {
+        font-size: 21px
+    }
+
+    .calday {
+        min-height: 43px
+    }
+
+    .tab {
+        padding: 7px 8px;
+        font-size: 10px
+    }
+}

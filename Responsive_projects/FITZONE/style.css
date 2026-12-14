@@ -1,0 +1,694 @@
+
+/* =================================
+   FITZONE - GLOBAL STYLES
+================================= */
+
+:root {
+    --orange: #ff642e;
+    --orange-dark: #e94d19;
+    --black: #101010;
+    --dark: #181818;
+    --card: #202020;
+    --white: #ffffff;
+    --text: #c5c5c5;
+    --muted: #929292;
+    --border: #343434;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 800;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+    background: #111111;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand,
+.footer-brand {
+    color: var(--white);
+    font-family: "Manrope", sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.navbar-brand span,
+.footer-brand span {
+    color: var(--orange);
+}
+
+.navbar .nav-link {
+    color: #d1d1d1;
+    font-weight: 600;
+    margin: 0 9px;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--orange);
+}
+
+.navbar-toggler {
+    border-color: #666666;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.btn-orange {
+    background: var(--orange);
+    color: var(--white);
+    border: 1px solid var(--orange);
+    border-radius: 5px;
+    padding: 12px 23px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.btn-orange:hover {
+    background: var(--orange-dark);
+    border-color: var(--orange-dark);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.btn-outline-orange {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: var(--orange);
+    border: 1px solid var(--orange);
+    border-radius: 5px;
+    padding: 11px 20px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.btn-outline-orange:hover {
+    background: var(--orange);
+    color: var(--white);
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero-section {
+    background: var(--dark);
+    padding: 90px 0;
+    overflow: hidden;
+}
+
+.hero-label,
+.section-label {
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.hero-section h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.hero-section h1 span {
+    color: var(--orange);
+}
+
+.hero-description {
+    max-width: 540px;
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 48px;
+}
+
+.hero-stats h3 {
+    color: var(--orange);
+    font-size: 26px;
+    margin-bottom: 3px;
+}
+
+.hero-stats p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+.hero-image-wrapper {
+    padding: 12px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    display: block;
+}
+
+
+/* =================================
+   COMMON SECTION STYLES
+================================= */
+
+.section-padding {
+    padding: 85px 0;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.section-title {
+    color: var(--white);
+    font-size: clamp(28px, 4vw, 39px);
+    margin-bottom: 13px;
+}
+
+.section-heading > p:last-child,
+.section-description {
+    color: var(--muted);
+}
+
+
+/* =================================
+   FITNESS PROGRAMS
+================================= */
+
+.program-card {
+    height: 100%;
+    overflow: hidden;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--orange);
+}
+
+.program-card > img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    object-position: center 30%;
+    display: block;
+}
+
+.program-content {
+    padding: 23px;
+}
+
+.program-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 100, 46, 0.12);
+    color: var(--orange);
+    border-radius: 7px;
+    font-size: 21px;
+    margin-bottom: 17px;
+}
+
+.program-content h4 {
+    color: var(--white);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.program-content p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* =================================
+   WHY CHOOSE FITZONE
+================================= */
+
+.choose-section {
+    background: var(--dark);
+}
+
+.choose-image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 11px;
+    display: block;
+}
+
+.choose-feature {
+    display: flex;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.choose-feature > i {
+    color: var(--orange);
+    font-size: 22px;
+}
+
+.choose-feature h5 {
+    color: var(--white);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.choose-feature p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* =================================
+   TRAINERS
+================================= */
+
+.trainer-card {
+    height: 100%;
+    overflow: hidden;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.trainer-card:hover {
+    transform: translateY(-6px);
+}
+
+.trainer-card img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+}
+
+.trainer-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.trainer-content h4 {
+    color: var(--white);
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.trainer-content p {
+    color: var(--orange);
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* =================================
+   PRICING
+================================= */
+
+.pricing-section {
+    background: var(--dark);
+}
+
+.pricing-card {
+    height: 100%;
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 32px 25px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--orange);
+}
+
+.pricing-card h4 {
+    color: var(--white);
+    font-size: 22px;
+}
+
+.plan-description {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.pricing-card > h2 {
+    color: var(--orange);
+    font-size: 34px;
+    margin: 25px 0;
+}
+
+.pricing-card > h2 span {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.pricing-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 28px;
+}
+
+.pricing-card li {
+    color: var(--text);
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.pricing-card li i {
+    color: var(--orange);
+    margin-right: 9px;
+}
+
+.featured-plan {
+    border-color: var(--orange);
+}
+
+.popular-label {
+    position: absolute;
+    top: 0;
+    right: 20px;
+    background: var(--orange);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 800;
+    padding: 7px 13px;
+    border-radius: 0 0 5px 5px;
+}
+
+
+/* =================================
+   WORKOUT SCHEDULE
+================================= */
+
+.schedule-table {
+    min-width: 550px;
+    color: var(--text);
+    background: var(--card);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.schedule-table th {
+    background: var(--orange);
+    color: var(--white);
+    padding: 16px;
+    border: none;
+}
+
+.schedule-table td {
+    background: var(--card);
+    color: var(--text);
+    padding: 15px 16px;
+    border-color: var(--border);
+}
+
+.schedule-table tbody tr:hover td {
+    background: #292929;
+}
+
+
+/* =================================
+   CONTACT
+================================= */
+
+.contact-section {
+    background: var(--dark);
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--text);
+    margin-top: 22px;
+}
+
+.contact-detail i {
+    color: var(--orange);
+    font-size: 20px;
+}
+
+.contact-form {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.contact-form h4 {
+    color: var(--white);
+    margin-bottom: 25px;
+}
+
+.contact-form .form-label {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-form .form-control {
+    background: #151515;
+    color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.contact-form .form-control::placeholder {
+    color: #777777;
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 0.2rem rgba(255, 100, 46, 0.15);
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+    background: #0b0b0b;
+    padding: 60px 0 20px;
+    border-top: 1px solid var(--border);
+}
+
+.footer-brand {
+    display: inline-block;
+    margin-bottom: 17px;
+}
+
+.footer p {
+    max-width: 300px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.footer h5 {
+    color: var(--white);
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.footer .row > div > a:not(.footer-brand) {
+    display: block;
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: var(--orange) !important;
+}
+
+.social-links {
+    display: flex;
+    gap: 13px;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--card);
+    color: var(--white);
+    border-radius: 50%;
+    transition: background 0.3s ease;
+}
+
+.social-links a:hover {
+    background: var(--orange);
+}
+
+.footer hr {
+    border-color: var(--border);
+    margin: 35px 0 20px;
+}
+
+.footer .copyright {
+    max-width: none;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Mobile screens */
+
+@media (max-width: 575.98px) {
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 39px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-stats {
+        gap: 23px;
+        margin-top: 35px;
+    }
+
+    .hero-stats h3 {
+        font-size: 21px;
+    }
+
+    .hero-image {
+        height: 290px;
+    }
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .program-card > img {
+        height: 220px;
+        object-position: center 30%;
+    }
+
+    .choose-image {
+        height: 300px;
+    }
+
+    .trainer-card img {
+        height: 300px;
+        object-position: center 20%;
+    }
+
+    .pricing-card {
+        padding: 28px 22px;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+
+    .footer {
+        padding-top: 45px;
+    }
+}
+
+
+/* Tablet screens */
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+
+    .hero-section {
+        padding: 70px 0;
+    }
+
+    .hero-image {
+        height: 370px;
+    }
+
+    .choose-image {
+        height: 350px;
+    }
+
+    .trainer-card img {
+        height: 310px;
+    }
+}

@@ -1,0 +1,855 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TASKFLOW | Project Management</title>
+
+    <link rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <span>TASKFLOW<span class="brand-dot">.</span></span>
+            </div>
+
+            <div class="workspace-label">WORKSPACE</div>
+
+            <nav class="sidebar-nav">
+
+                <a href="#overview" class="nav-link active">
+                    <i class="fas fa-th-large"></i>
+                    <span>Overview</span>
+                </a>
+
+                <a href="#my-tasks" class="nav-link">
+                    <i class="fas fa-tasks"></i>
+                    <span>My Tasks</span>
+                    <span class="nav-count">12</span>
+                </a>
+
+                <a href="#board" class="nav-link">
+                    <i class="fas fa-columns"></i>
+                    <span>Board View</span>
+                </a>
+
+                <a href="#calendar" class="nav-link">
+                    <i class="far fa-calendar-alt"></i>
+                    <span>Calendar</span>
+                </a>
+
+                <a href="#analytics" class="nav-link">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Analytics</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-divider"></div>
+
+            <div class="workspace-label">GENERAL</div>
+
+            <nav class="sidebar-nav">
+
+                <a href="#activity" class="nav-link">
+                    <i class="far fa-clock"></i>
+                    <span>Activity</span>
+                </a>
+
+                <a href="#settings" class="nav-link">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="help-card">
+
+                    <div class="help-icon">
+                        <i class="far fa-lightbulb"></i>
+                    </div>
+
+                    <h6>Stay productive!</h6>
+
+                    <p>
+                        Small progress every day leads to big results.
+                    </p>
+
+                </div>
+
+                <div class="profile-card">
+
+                    <div class="profile-avatar">B</div>
+
+                    <div class="profile-info">
+                        <h6>My Workspace</h6>
+                        <p>Personal account</p>
+                    </div>
+
+                    <i class="fas fa-ellipsis-h profile-menu"></i>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="overview">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <button class="mobile-menu-button"
+                    id="menuButton"
+                    aria-label="Toggle navigation">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <i class="fas fa-chevron-right"></i>
+                    <strong>Overview</strong>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <div class="date-display">
+                        <i class="far fa-calendar"></i>
+                        <span id="currentDate">Today</span>
+                    </div>
+
+                    <button class="icon-button"
+                        aria-label="Notifications">
+
+                        <i class="far fa-bell"></i>
+                        <span class="notification-dot"></span>
+
+                    </button>
+
+                    <div class="topbar-profile">
+
+                        <div class="profile-avatar">B</div>
+                        <span>My Account</span>
+                        <i class="fas fa-chevron-down"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div class="content-wrapper">
+
+                <!-- WELCOME SECTION -->
+                <section class="welcome-section">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            YOUR PERSONAL WORKSPACE
+                        </p>
+
+                        <h1>
+                            Good morning, Basha <span>✦</span>
+                        </h1>
+
+                        <p class="welcome-description">
+                            Here's what's happening with your tasks today.
+                        </p>
+
+                    </div>
+
+                    <button class="primary-button"
+                        id="createTaskButton">
+
+                        <i class="fas fa-plus"></i>
+                        Create Task
+
+                    </button>
+
+                </section>
+
+                <!-- STATISTICS -->
+                <section class="stats-grid" id="analytics">
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+
+                            <div class="stat-icon blue-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+
+                            <span class="stat-caption">ALL TASKS</span>
+
+                        </div>
+
+                        <h2 id="totalTasks">00</h2>
+                        <p>Total tasks in your workspace</p>
+
+                    </div>
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+
+                            <div class="stat-icon orange-icon">
+                                <i class="fas fa-hourglass-half"></i>
+                            </div>
+
+                            <span class="stat-caption">TO DO</span>
+
+                        </div>
+
+                        <h2 id="pendingTasks">00</h2>
+                        <p>Tasks waiting to be started</p>
+
+                    </div>
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+
+                            <div class="stat-icon purple-icon">
+                                <i class="fas fa-spinner"></i>
+                            </div>
+
+                            <span class="stat-caption">IN PROGRESS</span>
+
+                        </div>
+
+                        <h2 id="progressTasks">00</h2>
+                        <p>Tasks currently in progress</p>
+
+                    </div>
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+
+                            <div class="stat-icon green-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+
+                            <span class="stat-caption">COMPLETED</span>
+
+                        </div>
+
+                        <h2 id="completedTasks">00</h2>
+                        <p>Tasks successfully completed</p>
+
+                    </div>
+
+                </section>
+
+                <!-- TASK BOARD -->
+                <section class="board-section" id="board">
+
+                    <div class="board-heading">
+
+                        <div>
+                            <h2>My Task Board</h2>
+                            <p>
+                                Organize your work and keep moving forward.
+                            </p>
+                        </div>
+
+                        <div class="board-actions">
+
+                            <button class="secondary-button" id="filterButton">
+                                <i class="fas fa-filter"></i>
+                                Filter
+                            </button>
+
+                            <button class="secondary-button" id="sortButton">
+                                <i class="fas fa-sort-amount-down"></i>
+                                Sort
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- SEARCH -->
+                    <div class="board-toolbar">
+
+                        <div class="search-box">
+
+                            <i class="fas fa-search"></i>
+
+                            <input
+                                type="search"
+                                id="searchInput"
+                                placeholder="Search tasks..."
+                            >
+
+                        </div>
+
+                        <div class="board-view-label">
+                            <i class="fas fa-columns"></i>
+                            Board View
+                        </div>
+
+                    </div>
+
+                    <!-- KANBAN BOARD -->
+                    <div class="kanban-board">
+
+                        <!-- TO DO -->
+                        <div class="kanban-column">
+
+                            <div class="column-heading">
+
+                                <div class="column-title">
+
+                                    <span class="status-indicator todo-indicator"></span>
+
+                                    <h3>To Do</h3>
+
+                                    <span class="column-count">00</span>
+
+                                </div>
+
+                                <button class="column-menu"
+                                    aria-label="To Do options">
+
+                                    <i class="fas fa-ellipsis-h"></i>
+
+                                </button>
+
+                            </div>
+
+                            <div class="task-card-list" id="todoColumn">
+
+                                <article class="task-card">
+
+                                    <div class="task-card-top">
+
+                                        <span class="category-tag category-learning">
+                                            LEARNING
+                                        </span>
+
+                                        <button class="task-menu">
+                                            <i class="fas fa-ellipsis-h"></i>
+                                        </button>
+
+                                    </div>
+
+                                    <h4>Complete JavaScript fundamentals</h4>
+
+                                    <p>
+                                        Finish the remaining concepts and practice examples.
+                                    </p>
+
+                                    <div class="task-card-footer">
+
+                                        <span class="priority priority-high">
+                                            <i class="fas fa-flag"></i> High
+                                        </span>
+
+                                        <span class="task-date">
+                                            <i class="far fa-calendar"></i> Today
+                                        </span>
+
+                                    </div>
+
+                                </article>
+
+                                <article class="task-card">
+
+                                    <div class="task-card-top">
+
+                                        <span class="category-tag category-college">
+                                            COLLEGE
+                                        </span>
+
+                                        <button class="task-menu">
+                                            <i class="fas fa-ellipsis-h"></i>
+                                        </button>
+
+                                    </div>
+
+                                    <h4>Prepare college assignment</h4>
+
+                                    <p>
+                                        Complete the subject assignment.
+                                    </p>
+
+                                    <div class="task-card-footer">
+
+                                        <span class="priority priority-medium">
+                                            <i class="fas fa-flag"></i> Medium
+                                        </span>
+
+                                        <span class="task-date">
+                                            <i class="far fa-calendar"></i> Tomorrow
+                                        </span>
+
+                                    </div>
+
+                                </article>
+
+                            </div>
+
+                            <button class="add-column-task"
+                                data-status="To Do">
+
+                                <i class="fas fa-plus"></i>
+                                Add a task
+
+                            </button>
+
+                        </div>
+
+                        <!-- IN PROGRESS -->
+                        <div class="kanban-column">
+
+                            <div class="column-heading">
+
+                                <div class="column-title">
+
+                                    <span class="status-indicator progress-indicator"></span>
+
+                                    <h3>In Progress</h3>
+
+                                    <span class="column-count">00</span>
+
+                                </div>
+
+                                <button class="column-menu"
+                                    aria-label="Progress options">
+
+                                    <i class="fas fa-ellipsis-h"></i>
+
+                                </button>
+
+                            </div>
+
+                            <div class="task-card-list" id="progressColumn">
+
+                                <article class="task-card">
+
+                                    <div class="task-card-top">
+
+                                        <span class="category-tag category-project">
+                                            PROJECT
+                                        </span>
+
+                                        <button class="task-menu">
+                                            <i class="fas fa-ellipsis-h"></i>
+                                        </button>
+
+                                    </div>
+
+                                    <h4>Develop TASKFLOW dashboard</h4>
+
+                                    <p>
+                                        Build the responsive application interface.
+                                    </p>
+
+                                    <div class="task-card-footer">
+
+                                        <span class="priority priority-high">
+                                            <i class="fas fa-flag"></i> High
+                                        </span>
+
+                                        <span class="task-date">
+                                            <i class="far fa-calendar"></i> Today
+                                        </span>
+
+                                    </div>
+
+                                </article>
+
+                                <article class="task-card">
+
+                                    <div class="task-card-top">
+
+                                        <span class="category-tag category-learning">
+                                            LEARNING
+                                        </span>
+
+                                        <button class="task-menu">
+                                            <i class="fas fa-ellipsis-h"></i>
+                                        </button>
+
+                                    </div>
+
+                                    <h4>Practice Python DSA</h4>
+
+                                    <p>
+                                        Solve array and string problems.
+                                    </p>
+
+                                    <div class="task-card-footer">
+
+                                        <span class="priority priority-medium">
+                                            <i class="fas fa-flag"></i> Medium
+                                        </span>
+
+                                        <span class="task-date">
+                                            <i class="far fa-calendar"></i> Friday
+                                        </span>
+
+                                    </div>
+
+                                </article>
+
+                            </div>
+
+                            <button class="add-column-task"
+                                data-status="In Progress">
+
+                                <i class="fas fa-plus"></i>
+                                Add a task
+
+                            </button>
+
+                        </div>
+
+                        <!-- COMPLETED -->
+                        <div class="kanban-column">
+
+                            <div class="column-heading">
+
+                                <div class="column-title">
+
+                                    <span class="status-indicator done-indicator"></span>
+
+                                    <h3>Completed</h3>
+
+                                    <span class="column-count">00</span>
+
+                                </div>
+
+                                <button class="column-menu"
+                                    aria-label="Completed options">
+
+                                    <i class="fas fa-ellipsis-h"></i>
+
+                                </button>
+
+                            </div>
+
+                            <div class="task-card-list" id="doneColumn">
+
+                                <article class="task-card">
+
+                                    <div class="task-card-top">
+
+                                        <span class="category-tag category-project">
+                                            PROJECT
+                                        </span>
+
+                                        <button class="task-menu">
+                                            <i class="fas fa-ellipsis-h"></i>
+                                        </button>
+
+                                    </div>
+
+                                    <h4>Complete responsive portfolio</h4>
+
+                                    <p>
+                                        Finish the responsive website projects.
+                                    </p>
+
+                                    <div class="task-card-footer">
+
+                                        <span class="priority priority-low">
+                                            <i class="fas fa-flag"></i> Low
+                                        </span>
+
+                                        <span class="task-date">
+                                            <i class="fas fa-check-circle"></i> Done
+                                        </span>
+
+                                    </div>
+
+                                </article>
+
+                            </div>
+
+                            <button class="add-column-task"
+                                data-status="Completed">
+
+                                <i class="fas fa-plus"></i>
+                                Add a task
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- BOTTOM SECTION -->
+                <section class="bottom-grid" id="activity">
+
+                    <div class="bottom-card">
+
+                        <div class="bottom-card-heading">
+                            <h3>Productivity Overview</h3>
+                            <span>This week</span>
+                        </div>
+
+                        <div class="productivity-content">
+
+                            <div class="progress-circle">
+
+                                <div class="progress-circle-inner">
+
+                                    <strong id="completionRate">00%</strong>
+                                    <span>Completed</span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="productivity-info">
+
+                                <h4>Keep it up!</h4>
+
+                                <p>
+                                    Every completed task brings you closer to your goals.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="bottom-card">
+
+                        <div class="bottom-card-heading">
+                            <h3>Recent Activity</h3>
+                            <span>Latest updates</span>
+                        </div>
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon activity-green">
+                                <i class="fas fa-check"></i>
+                            </div>
+
+                            <div>
+                                <p>Completed a task</p>
+                                <span>Portfolio website</span>
+                            </div>
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            <div class="activity-icon activity-blue">
+                                <i class="fas fa-plus"></i>
+                            </div>
+
+                            <div>
+                                <p>Created a task</p>
+                                <span>Practice Python DSA</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <footer class="footer">
+                    TASKFLOW · Organize your work. Achieve your goals.
+                </footer>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- ======================================
+         CREATE TASK MODAL
+    ====================================== -->
+
+    <div class="modal-overlay"
+        id="taskModal"
+        aria-hidden="true">
+
+        <div class="task-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle">
+
+            <div class="modal-header">
+
+                <div>
+                    <h2 id="modalTitle">Create New Task</h2>
+                    <p>Fill in the details to create your task.</p>
+                </div>
+
+                <button type="button"
+                    class="modal-close"
+                    id="closeModalButton"
+                    aria-label="Close modal">
+
+                    <i class="fas fa-times"></i>
+
+                </button>
+
+            </div>
+
+            <form id="taskForm">
+
+                <div class="form-group">
+
+                    <label for="taskTitle">Task Title *</label>
+
+                    <input
+                        type="text"
+                        id="taskTitle"
+                        class="form-control"
+                        placeholder="Enter task title"
+                        maxlength="80"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="taskDescription">Description</label>
+
+                    <textarea
+                        id="taskDescription"
+                        class="form-control"
+                        rows="3"
+                        maxlength="300"
+                        placeholder="Describe your task..."></textarea>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group col-md-6">
+
+                        <label for="taskCategory">Category</label>
+
+                        <select id="taskCategory" class="form-control">
+
+                            <option value="Personal">Personal</option>
+                            <option value="College">College</option>
+                            <option value="Learning">Learning</option>
+                            <option value="Project">Project</option>
+                            <option value="Work">Work</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group col-md-6">
+
+                        <label for="taskPriority">Priority</label>
+
+                        <select id="taskPriority" class="form-control">
+
+                            <option value="Low">Low</option>
+                            <option value="Medium" selected>Medium</option>
+                            <option value="High">High</option>
+                            <option value="Urgent">Urgent</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group col-md-6">
+
+                        <label for="taskDueDate">Due Date</label>
+
+                        <input
+                            type="date"
+                            id="taskDueDate"
+                            class="form-control"
+                        >
+
+                    </div>
+
+                    <div class="form-group col-md-6">
+
+                        <label for="taskStatus">Status</label>
+
+                        <select id="taskStatus" class="form-control">
+
+                            <option value="To Do">To Do</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Completed">Completed</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <p class="form-error" id="formError"></p>
+
+                <div class="modal-actions">
+
+                    <button type="button"
+                        class="cancel-button"
+                        id="cancelModalButton">
+
+                        Cancel
+
+                    </button>
+
+                    <button type="submit" class="primary-button">
+
+                        <i class="fas fa-plus"></i>
+                        Create Task
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
