@@ -9,19 +9,28 @@ This repository contains 9 frontend projects organized into three categories: St
 ## Projects
 
 ### 1. Static Projects
-- **Savora** – Premium Restaurant Website
-- **Finora** – Finance Website
-- **Wanderlust** – Travel Website
+
+| Project | Description | Source Code |
+|---|---|---|
+| Savora | Premium Restaurant Website | [View Project](./Static_projects/Savora/) |
+| Finora | Finance Website | [View Project](./Static_projects/Finora/) |
+| Wanderlust | Travel Website | [View Project](./Static_projects/Wanderlust/) |
 
 ### 2. Responsive Projects
-- **FITZONE** – Fitness and Gym Website
-- **SHOPNEST** – Responsive E-commerce Website
-- **Travelora** – Travel Website
+
+| Project | Description | Source Code |
+|---|---|---|
+| FITZONE | Fitness and Gym Website | [View Project](./Responsive_projects/FITZONE/) |
+| SHOPNEST | Responsive E-commerce Website | [View Project](./Responsive_projects/SHOPNEST/) |
+| Travelora | Travel Website | [View Project](./Responsive_projects/Travelora/) |
 
 ### 3. Dynamic Projects
-- **TASKFLOW** – Task Management Dashboard
-- **ShopEase** – E-commerce Web Application
-- **JobTrakr** – Job Application Tracker
+
+| Project | Description | Source Code |
+|---|---|---|
+| TASKFLOW | Task Management Dashboard | [View Project](./Dynamic_projects/TASKFLOW/) |
+| ShopEase | E-commerce Web Application | [View Project](./Dynamic_projects/ShopEase/) |
+| JobTrakr | Job Application Tracker | [View Project](./Dynamic_projects/JobTrakr/) |
 
 ## Technologies Used
 
