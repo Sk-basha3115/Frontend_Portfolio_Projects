@@ -1,12 +1,16 @@
 
-name: Deploy Savora Website
+name: Deploy Frontend Portfolio
 
 on:
   push:
     branches:
       - main
     paths:
-      - "Static_projects/Savora/**"
+      - "index.html"
+      - "style.css"
+      - "Static_projects/**"
+      - "Responsive_projects/**"
+      - "Dynamic_projects/**"
       - ".github/workflows/savora.yml"
   workflow_dispatch:
 
@@ -24,6 +28,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     runs-on: ubuntu-latest
 
     steps:
@@ -33,10 +38,11 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Prepare Savora website
+      - name: Prepare complete portfolio
         run: |
           mkdir public
-          cp -r Static_projects/Savora/. public/
+          cp index.html style.css public/
+          cp -r Static_projects Responsive_projects Dynamic_projects public/
 
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
